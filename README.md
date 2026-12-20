@@ -15,7 +15,7 @@ Aplikasi perpustakaan sederhana berbasis web untuk mengelola data buku, anggota,
 
 4. Import file `perpustakaan.sql` ke database.
 
-5. Buka file koneksi.php dan sesuaikan konfigurasi database, terutama bagian password, dengan password PostgreSQL yang digunakan di komputer masing-masing.
+5. Buka file `koneksi.php` dan sesuaikan konfigurasi database, terutama bagian password, dengan password PostgreSQL yang digunakan di komputer masing-masing.
 
 6. Jalankan Apache melalui XAMPP.
 
